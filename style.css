@@ -1,0 +1,203 @@
+*{
+    margin: 0;
+    padding: 0;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+/* --NAVBAR-- */
+.navbar-cantainer{
+    width: 100%;
+    height: 9cqh;
+    background-color: #1d1b1b;
+    border-bottom: 1px solid #393939;
+
+}
+.first-line{
+    position: relative;
+    display: flex;
+    justify-content: space-evenly;
+    border: 1px solid #393939;
+    height: 50px;
+
+}
+.login-signup{
+
+     word-spacing: 5px;
+    font-size: 12px;
+    padding: 15px;
+    height: 18.5px;
+    border-right: 1px solid #393939;
+    border-left: 1px solid #393939;
+    margin-left: 170px;
+}
+
+.subscriber{
+
+    word-spacing: 5px;
+    font-size: 12px;
+    padding: 15px;
+    height: 18.5px;
+    border-right: 1px solid #393939;
+    border-left: 1px solid #393939;
+    margin-right: 0px;
+
+}
+.marvel-log{
+    margin:100px;
+    
+}
+.sec-line{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+
+}
+.text{
+word-spacing: 15px;
+font-size: 12px;
+text-decoration: none;
+}
+.notext{
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    height: 40px;
+    background-color: black;
+}
+
+.notext-line{
+    margin-top: 7px;
+}
+
+       /* HERO */
+
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://cdn.marvel.com/content/1x/thenewavengers_lob_mas_min_dsk_02.jpg);
+    height: 400px;
+    width: 100%;
+}
+#hero-text{
+    margin-left: 230px;
+    margin-bottom: 50px;
+    font-size: 20px;
+    
+}
+
+
+.movie-container-1{
+  
+    margin-bottom: 25px;
+    height: 370px;
+    width: 100%;
+}
+
+
+.movies-1{
+    display: flex;
+    justify-content: space-evenly;
+    color: black;
+
+}
+.size{
+    width: 270px;
+    
+}
+.hero-2{
+    background-image: url(https://cdn.marvel.com/content/1x/dplus_lob_mas_dsk_05.jpg);
+    height: 550px;
+    width: 100%;
+    margin-top: 50px;
+
+}
+#hero2{
+    margin-top: 150px;
+    margin-left: 390px;
+}
+.all-movies{
+    margin-top: 100px;
+    margin-left: 140px;
+}
+.allmov{
+    height: 1730px;
+    width: 1640px;
+}
+#mov{
+    width: 290px;
+}
+
+
+    /* FOOTER */
+.footer {
+  margin-bottom: 100px;
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 40px 20px;
+}
+
+.footer__content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer__section {
+  flex: 1 1 200px;
+  margin: 10px;
+}
+
+.footer__section h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #e62429; 
+}
+
+.footer__section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer__section li {
+  margin-bottom: 10px;
+}
+
+.footer__section a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer__section a:hover {
+  color: #e62429;
+  text-decoration: underline;
+}
+
+.footer__bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #444;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.footer__section .social li {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.footer__section .social a:hover {
+  color: #e62429;
+}
+.footer__section {
+    width: 100%;
+    max-width: 300px;
+  }
